@@ -1,0 +1,22 @@
+$${
+
+TOGGLE(@autoclick);
+
+IF(@autoclick);
+
+    LOG("&aAutoClick moderno: ON");
+
+    DO();
+
+        ATTACKWHENREADY(100);
+
+    UNTIL(!@autoclick);
+
+ELSE;
+
+    LOG("&cAutoClick moderno: OFF");
+    STOP();
+
+ENDIF;
+
+}$$
